@@ -1,3 +1,8 @@
+---
+name: code-writer
+description: Coding style rules for writing simple, readable and maintainable code.
+---
+
 - Make the code simple (as simple as possible). Even you can use a Tree or any advanced data structure, try to use a regular list even if it takes extra steps.
 - Except file paths, api endpoints, translations keys and exceptions, never put raw/magic values
 - Make the code with the least amount of idiomatic statements
